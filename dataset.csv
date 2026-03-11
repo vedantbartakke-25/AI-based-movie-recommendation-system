@@ -1,0 +1,251 @@
+UserID,MovieTitle,Genre,Rating
+1,Inception,Sci-Fi,4.8
+1,The Dark Knight,Action,4.9
+1,Interstellar,Sci-Fi,4.7
+1,Avatar,Sci-Fi,4.2
+1,Blade Runner,Sci-Fi,4.6
+2,Titanic,Romance,4.5
+2,The Notebook,Romance,4.3
+2,La La Land,Romance,4.7
+2,Pretty Woman,Romance,4.1
+2,Ghost,Romance,4.4
+3,Avengers Endgame,Action,4.8
+3,Mad Max Fury Road,Action,4.6
+3,Die Hard,Action,4.4
+3,John Wick,Action,4.7
+3,Mission Impossible,Action,4.3
+4,The Shawshank Redemption,Drama,4.9
+4,Forrest Gump,Drama,4.8
+4,The Godfather,Drama,4.9
+4,Schindler's List,Drama,4.7
+4,12 Angry Men,Drama,4.6
+5,Pulp Fiction,Crime,4.8
+5,Goodfellas,Crime,4.7
+5,The Godfather,Crime,4.9
+5,Casino,Crime,4.5
+5,Scarface,Crime,4.3
+6,Toy Story,Animation,4.6
+6,Finding Nemo,Animation,4.5
+6,Shrek,Animation,4.3
+6,The Lion King,Animation,4.8
+6,Frozen,Animation,4.4
+7,The Conjuring,Horror,4.2
+7,Get Out,Horror,4.5
+7,A Quiet Place,Horror,4.3
+7,Hereditary,Horror,4.1
+7,The Exorcist,Horror,4.4
+8,Superbad,Comedy,4.2
+8,Anchorman,Comedy,4.1
+8,The Hangover,Comedy,4.3
+8,Bridesmaids,Comedy,4.0
+8,Dumb and Dumber,Comedy,3.9
+9,The Lord of the Rings,Fantasy,4.9
+9,Harry Potter,Fantasy,4.6
+9,The Hobbit,Fantasy,4.3
+9,Pirates of the Caribbean,Fantasy,4.2
+9,The Chronicles of Narnia,Fantasy,4.1
+10,Se7en,Thriller,4.6
+10,The Silence of the Lambs,Thriller,4.8
+10,Gone Girl,Thriller,4.4
+10,Zodiac,Thriller,4.3
+10,Shutter Island,Thriller,4.5
+11,The Matrix,Sci-Fi,4.8
+11,Terminator 2,Sci-Fi,4.6
+11,Alien,Sci-Fi,4.5
+11,Star Wars,Sci-Fi,4.9
+11,E.T.,Sci-Fi,4.3
+12,Dirty Dancing,Romance,4.2
+12,When Harry Met Sally,Romance,4.4
+12,Sleepless in Seattle,Romance,4.1
+12,You've Got Mail,Romance,4.0
+12,The Princess Bride,Romance,4.6
+13,Fast & Furious,Action,4.1
+13,Transformers,Action,3.9
+13,The Bourne Identity,Action,4.4
+13,Casino Royale,Action,4.5
+13,Top Gun,Action,4.3
+14,Casablanca,Drama,4.7
+14,Gone with the Wind,Drama,4.4
+14,Citizen Kane,Drama,4.6
+14,The Pianist,Drama,4.5
+14,A Beautiful Mind,Drama,4.3
+15,Heat,Crime,4.5
+15,The Departed,Crime,4.6
+15,Donnie Brasco,Crime,4.2
+15,The Untouchables,Crime,4.4
+15,Once Upon a Time in America,Crime,4.3
+16,Monsters Inc,Animation,4.4
+16,Up,Animation,4.7
+16,WALL-E,Animation,4.6
+16,Inside Out,Animation,4.5
+16,Coco,Animation,4.3
+17,The Shining,Horror,4.3
+17,Halloween,Horror,4.1
+17,Psycho,Horror,4.4
+17,Jaws,Horror,4.2
+17,It,Horror,4.0
+18,Groundhog Day,Comedy,4.4
+18,Coming to America,Comedy,4.2
+18,Big,Comedy,4.1
+18,Mrs Doubtfire,Comedy,4.3
+18,Liar Liar,Comedy,4.0
+19,The Dark Crystal,Fantasy,4.1
+19,Labyrinth,Fantasy,4.2
+19,The NeverEnding Story,Fantasy,4.0
+19,Willow,Fantasy,3.9
+19,Legend,Fantasy,3.8
+20,North by Northwest,Thriller,4.5
+20,Rear Window,Thriller,4.6
+20,Vertigo,Thriller,4.4
+20,The Birds,Thriller,4.2
+20,Psycho,Thriller,4.7
+21,Guardians of the Galaxy,Sci-Fi,4.4
+21,Iron Man,Sci-Fi,4.3
+21,Spider-Man,Sci-Fi,4.2
+21,X-Men,Sci-Fi,4.1
+21,Captain America,Sci-Fi,4.0
+22,My Big Fat Greek Wedding,Romance,4.0
+22,Bridget Jones Diary,Romance,4.1
+22,How to Lose a Guy in 10 Days,Romance,3.9
+22,The Holiday,Romance,4.2
+22,Love Actually,Romance,4.3
+23,Gladiator,Action,4.6
+23,300,Action,4.2
+23,Troy,Action,4.1
+23,Braveheart,Action,4.5
+23,The Last Samurai,Action,4.3
+24,Rain Man,Drama,4.4
+24,Good Will Hunting,Drama,4.6
+24,Dead Poets Society,Drama,4.5
+24,The Pursuit of Happyness,Drama,4.3
+24,Philadelphia,Drama,4.2
+25,The Italian Job,Crime,4.1
+25,Ocean's Eleven,Crime,4.3
+25,The Thomas Crown Affair,Crime,4.0
+25,Now You See Me,Crime,4.2
+25,Baby Driver,Crime,4.4
+26,Moana,Animation,4.3
+26,Zootopia,Animation,4.4
+26,Big Hero 6,Animation,4.2
+26,Tangled,Animation,4.1
+26,The Incredibles,Animation,4.5
+27,The Ring,Horror,4.0
+27,Paranormal Activity,Horror,3.8
+27,Saw,Horror,3.9
+27,The Blair Witch Project,Horror,3.7
+27,Scream,Horror,4.1
+28,Zoolander,Comedy,4.0
+28,Wedding Crashers,Comedy,4.1
+28,Old School,Comedy,3.9
+28,Meet the Parents,Comedy,4.2
+28,There's Something About Mary,Comedy,3.8
+29,Pan's Labyrinth,Fantasy,4.4
+29,The Shape of Water,Fantasy,4.2
+29,Big Fish,Fantasy,4.3
+29,Edward Scissorhands,Fantasy,4.1
+29,Beetlejuice,Fantasy,4.0
+30,Fatal Attraction,Thriller,4.1
+30,Basic Instinct,Thriller,4.0
+30,The Sixth Sense,Thriller,4.4
+30,Misery,Thriller,4.3
+30,Cape Fear,Thriller,4.2
+31,Back to the Future,Sci-Fi,4.7
+31,Jurassic Park,Sci-Fi,4.6
+31,Close Encounters,Sci-Fi,4.2
+31,The Time Machine,Sci-Fi,3.9
+31,Minority Report,Sci-Fi,4.3
+32,Roman Holiday,Romance,4.3
+32,An Affair to Remember,Romance,4.2
+32,The Way We Were,Romance,4.1
+32,Doctor Zhivago,Romance,4.4
+32,Out of Africa,Romance,4.0
+33,Speed,Action,4.2
+33,Point Break,Action,4.1
+33,Face/Off,Action,4.0
+33,Con Air,Action,3.9
+33,The Rock,Action,4.3
+34,Amadeus,Drama,4.5
+34,Gandhi,Drama,4.3
+34,Lawrence of Arabia,Drama,4.6
+34,Ben-Hur,Drama,4.4
+34,The English Patient,Drama,4.1
+35,L.A. Confidential,Crime,4.4
+35,Chinatown,Crime,4.5
+35,Miller's Crossing,Crime,4.2
+35,The Long Good Friday,Crime,4.1
+35,Reservoir Dogs,Crime,4.3
+36,Spirited Away,Animation,4.6
+36,My Neighbor Totoro,Animation,4.4
+36,Princess Mononoke,Animation,4.5
+36,Howl's Moving Castle,Animation,4.3
+36,Castle in the Sky,Animation,4.2
+37,The Texas Chain Saw Massacre,Horror,3.9
+37,Dawn of the Dead,Horror,4.0
+37,Night of the Living Dead,Horror,3.8
+37,The Thing,Horror,4.2
+37,An American Werewolf in London,Horror,4.1
+38,Airplane!,Comedy,4.3
+38,The Naked Gun,Comedy,4.1
+38,Blazing Saddles,Comedy,4.2
+38,Young Frankenstein,Comedy,4.4
+38,Spaceballs,Comedy,4.0
+39,The Princess Bride,Fantasy,4.6
+39,The Wizard of Oz,Fantasy,4.5
+39,Alice in Wonderland,Fantasy,4.1
+39,The Secret Garden,Fantasy,4.0
+39,Mary Poppins,Fantasy,4.3
+40,Marathon Man,Thriller,4.2
+40,The Manchurian Candidate,Thriller,4.3
+40,Three Days of the Condor,Thriller,4.1
+40,All the President's Men,Thriller,4.4
+40,The Parallax View,Thriller,4.0
+41,2001 A Space Odyssey,Sci-Fi,4.4
+41,Solaris,Sci-Fi,4.1
+41,Metropolis,Sci-Fi,4.3
+41,The Day the Earth Stood Still,Sci-Fi,4.0
+41,Planet of the Apes,Sci-Fi,4.2
+42,Sabrina,Romance,4.1
+42,Breakfast at Tiffany's,Romance,4.4
+42,My Fair Lady,Romance,4.3
+42,The Sound of Music,Romance,4.2
+42,West Side Story,Romance,4.5
+43,Lethal Weapon,Action,4.1
+43,Beverly Hills Cop,Action,4.0
+43,48 Hrs,Action,3.9
+43,Rush Hour,Action,4.2
+43,Bad Boys,Action,4.1
+44,On the Waterfront,Drama,4.4
+44,Raging Bull,Drama,4.5
+44,Taxi Driver,Drama,4.6
+44,The Deer Hunter,Drama,4.3
+44,Apocalypse Now,Drama,4.7
+45,The Usual Suspects,Crime,4.5
+45,Fargo,Crime,4.4
+45,No Country for Old Men,Crime,4.6
+45,There Will Be Blood,Crime,4.3
+45,The French Connection,Crime,4.2
+46,Beauty and the Beast,Animation,4.4
+46,The Little Mermaid,Animation,4.2
+46,Aladdin,Animation,4.3
+46,Pocahontas,Animation,4.0
+46,Mulan,Animation,4.1
+47,Rosemary's Baby,Horror,4.2
+47,The Omen,Horror,4.0
+47,Poltergeist,Horror,4.1
+47,The Amityville Horror,Horror,3.9
+47,The Changeling,Horror,4.3
+48,Ghostbusters,Comedy,4.3
+48,Beetlejuice,Comedy,4.1
+48,The Mask,Comedy,4.0
+48,Ace Ventura,Comedy,3.9
+48,The Truman Show,Comedy,4.4
+49,The Lord of the Rings,Fantasy,4.8
+49,Star Wars,Fantasy,4.9
+49,Indiana Jones,Fantasy,4.6
+49,E.T.,Fantasy,4.3
+49,Superman,Fantasy,4.2
+50,The French Connection,Thriller,4.3
+50,Bullitt,Thriller,4.2
+50,Dirty Harry,Thriller,4.4
+50,Serpico,Thriller,4.1
+50,Dog Day Afternoon,Thriller,4.5

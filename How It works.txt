@@ -1,0 +1,6 @@
+Loads dataset.csv with 50 users and 250 ratings
+Samples top movies from 6 different genres for you to rate
+Builds user profiles based on genre preferences
+Finds similar users using KNN with Cosine Similarity
+Recommends movies that similar users rated highly
+Displays ranked results with genres and confidence scores
